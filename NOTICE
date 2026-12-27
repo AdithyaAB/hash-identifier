@@ -1,0 +1,10 @@
+Hash Identifier
+
+The design and the documentation in learn/ come from the Hash Identifier
+project in CarterPerez-dev/Cybersecurity-Projects, ©AngelaMos, 2026:
+https://github.com/CarterPerez-dev/Cybersecurity-Projects
+Licensed under AGPL-3.0 (see LICENSE).
+
+Changes in this repository (December 2026): standalone packaging, code and
+tests written from the documentation, Python 3.10+ support, Docker and CI
+files, and small edits to learn/.
